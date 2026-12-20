@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" width="640" height="800">
-<rect width="100%" height="100%" fill="#631a47"/>
-<circle cx="565" cy="344" r="280" fill="#ffaf88" opacity=".45"/>
-<circle cx="525" cy="200" r="160" fill="#f8e3f3" opacity=".92"/>
-<path d="M-20 616 217 328 440 720 700 408 V800H-20Z" fill="#ffaf88" opacity=".4"/>
-<path d="M45 45h26m-13-13v26" stroke="#f8e3f3" stroke-width="3"/>
-<text x="42" y="738" fill="#f8e3f3" font-family="monospace" font-size="24" font-weight="bold">SWE POSTER</text>
-<text x="42" y="766" fill="#ffaf88" font-family="monospace" font-size="15" letter-spacing="3">WRAPPED / DEMO ART</text>
-</svg>

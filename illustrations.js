@@ -1,6 +1,6 @@
 // Slide decorations and label artwork.
 
-// Original demo ornament replaces the official wordmark artwork.
+// Columbia crown artwork used in the published Wrapped.
 const cuMark=new Image();
 cuMark.src='assets/campus-mark.svg';
 const art=(content,cls='')=>'<svg aria-hidden="true" class="'+cls+'" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">'+content+'</svg>';

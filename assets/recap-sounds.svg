@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 416" width="640" height="416">
-<rect width="100%" height="100%" fill="#191931"/>
-<circle cx="565" cy="178" r="145" fill="#b7dfcb" opacity=".45"/>
-<circle cx="525" cy="104" r="83" fill="#ffce52" opacity=".92"/>
-<path d="M-20 320 217 170 440 374 700 212 V416H-20Z" fill="#b7dfcb" opacity=".4"/>
-<path d="M45 45h26m-13-13v26" stroke="#ffce52" stroke-width="3"/>
-<text x="42" y="354" fill="#ffce52" font-family="monospace" font-size="24" font-weight="bold">RECAP SOUNDS</text>
-<text x="42" y="382" fill="#b7dfcb" font-family="monospace" font-size="15" letter-spacing="3">WRAPPED / DEMO ART</text>
-</svg>

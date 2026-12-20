@@ -55,6 +55,7 @@ count.textContent=String(i+1).padStart(2,'0')+' / 13';
 steps.value=String(i);
 prev.disabled=!i;next.disabled=i===12;runProgress();window.scrollTo(0,0);if(document.body.classList.contains('focusDeck'))document.querySelector('main').scrollTop=0;
 try{history.replaceState(null,'','#'+ids[i])}catch{}
+if(sounding)playMusic(i);
 
 }
 prev.onclick=()=>{auto(false);go(current-1)};next.onclick=()=>{auto(false);go(current+1)};
@@ -88,6 +89,28 @@ screenBtn.onclick=async()=>{
 document.addEventListener('fullscreenchange',displayFull);document.addEventListener('webkitfullscreenchange',displayFull);
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){document.body.classList.remove('focusDeck');displayFull()}});
 displayFull();
+const soundButton=document.querySelector('#fx');
+const soundtrack=document.querySelector('#soundtrack');
+const musicTracks=['cold-open', 'on-the-clock', 'pizza-break', 'first-week', 'first-build', 'daily-driver', 'city-mode', 'after-hours', 'showtime', 'demo-day', 'winter-study', 'next-up', 'see-you'];
+function playMusic(i){
+ const track=musicTracks[i];
+ if(!sounding||!track){soundtrack.pause();return}
+ const source='music/'+track+'.mp3';
+ if(soundtrack.getAttribute('src')!==source) soundtrack.setAttribute('src',source);
+ soundtrack.volume=.42;
+ soundtrack.play().catch(()=>{});
+}
+let sounding=false;
+
+function speaker(){control(soundButton,sounding?'Mute sound':'Turn sound on','<path d="M3 9h4l5-5v16l-5-5H3Z"/>'+(sounding?'<path d="M15 8q4 4 0 8M18 5q7 7 0 14"/>':'<path d="M16 9l6 6m0-6-6 6"/>'))}
+speaker();
+soundButton.onclick=()=>{
+ sounding=!sounding;
+ soundButton.setAttribute('aria-pressed',String(sounding));
+ speaker();
+ playMusic(current);
+};
+
 function fillIcons(i){
  if(i!==9)return;
  const slots=stage.querySelectorAll('.projectIcon');

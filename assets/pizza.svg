@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
-<rect width="100%" height="100%" fill="#281d58"/>
-<circle cx="565" cy="206" r="168" fill="#ffb6c9" opacity=".45"/>
-<circle cx="525" cy="120" r="96" fill="#fff6e3" opacity=".92"/>
-<path d="M-20 369 217 196 440 432 700 244 V480H-20Z" fill="#ffb6c9" opacity=".4"/>
-<path d="M45 45h26m-13-13v26" stroke="#fff6e3" stroke-width="3"/>
-<text x="42" y="418" fill="#fff6e3" font-family="monospace" font-size="24" font-weight="bold">PIZZA</text>
-<text x="42" y="446" fill="#ffb6c9" font-family="monospace" font-size="15" letter-spacing="3">WRAPPED / DEMO ART</text>
-</svg>

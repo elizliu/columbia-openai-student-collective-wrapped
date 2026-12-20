@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
-<rect width="100%" height="100%" fill="#631a47"/>
-<circle cx="565" cy="206" r="168" fill="#ffaf88" opacity=".45"/>
-<circle cx="525" cy="120" r="96" fill="#f8e3f3" opacity=".92"/>
-<path d="M-20 369 217 196 440 432 700 244 V480H-20Z" fill="#ffaf88" opacity=".4"/>
-<path d="M45 45h26m-13-13v26" stroke="#f8e3f3" stroke-width="3"/>
-<text x="42" y="418" fill="#f8e3f3" font-family="monospace" font-size="24" font-weight="bold">EARLY WIDE</text>
-<text x="42" y="446" fill="#ffaf88" font-family="monospace" font-size="15" letter-spacing="3">WRAPPED / DEMO ART</text>
-</svg>
