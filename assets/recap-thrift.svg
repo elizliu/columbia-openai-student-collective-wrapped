@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 433" width="640" height="433">
+<rect width="100%" height="100%" fill="#281d58"/>
+<circle cx="565" cy="186" r="151" fill="#ffb6c9" opacity=".45"/>
+<circle cx="525" cy="108" r="86" fill="#fff6e3" opacity=".92"/>
+<path d="M-20 333 217 177 440 389 700 220 V433H-20Z" fill="#ffb6c9" opacity=".4"/>
+<path d="M45 45h26m-13-13v26" stroke="#fff6e3" stroke-width="3"/>
+<text x="42" y="371" fill="#fff6e3" font-family="monospace" font-size="24" font-weight="bold">RECAP THRIFT</text>
+<text x="42" y="399" fill="#ffb6c9" font-family="monospace" font-size="15" letter-spacing="3">WRAPPED / DEMO ART</text>
+</svg>
